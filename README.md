@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @LilSean2004
+- 👋 Hi, I’m Sean Pamire [@LilSean2004]
 - 👀 I’m interested in cyber security 
 - 🌱 I’m currently learning Information Systems 
 - 💞️ I’m looking to collaborate on Ethical Hacking
