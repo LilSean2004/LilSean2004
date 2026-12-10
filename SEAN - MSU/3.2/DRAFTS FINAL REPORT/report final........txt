@@ -1,0 +1,572 @@
+CHAPTER 1: INTRODUCTION
+
+1.1 Introduction
+
+Work-Related Learning (WRL) is an integral part of the Bachelor of Commerce Honours Degree in Information Systems at Midlands State University. The programme aims to offer structured industrial exposure to students to complement their academic learning, allowing students to apply the concepts learnt in the academic environment to a professional setting (Midlands State University, 2026). The purpose of the attachment is to build technical skills, professional behavior, communication skills, and understanding of the organizational environment in which information systems are used (Laudon and Laudon, 2023).
+
+This report covers the attachment carried out by Grant Thornton Chartered Accountants Zimbabwe from 5 January 2026 to 31 December 2026. The student was assigned to the Information Technology (IT) department where he was rotated into the IT Support and Services unit with a planned rotation to the IT Audit unit. The report has been structured in five chapters as per the INFO342 guidelines. Chapter One introduces the organisation and its culture; Chapter Two analyses the nature of the professional services industry; Chapter Three compares expectations against reality and evaluates the relevance of assignments to the degree programme; Chapter Four evaluates personal and professional development; and Chapter Five presents conclusions and recommendations.
+
+The report is reflective and analytical in nature, rather than descriptive. In some cases, the discussion is based on academic literature, industry standards and regulatory frameworks. Sources are cited in the Harvard referencing style.
+
+The organisation's background and history is essential to the project.The project needs the background and history of the organisation.
+
+ This is what Grant Thornton has to say about a Global Perspective.
+
+Grant Thornton International Limited (GTIL) is one of the world's leading networks of independent assurance, tax and advisory firms. The network is always among the world's biggest professional services firms, consisting of over 60,000 staff members in over 140 territories (Grant Thornton, 2026). The network's member firms work with privately held companies, publicly listed companies and public sector organisations, especially dynamic and growth focused organisations.
+
+The network's worldwide positioning as the largest professional services network outside the “Big Four” has resulted in a unique strategic identity. Instead of being the big guy, GTIL member firms offer to be agile, relationship-based and entrepreneurial, making a point of having a mid-market focus (Grant Thornton, 2026). This positioning has clear consequences for the culture and operating model of member firms as explained in Section 1.3 below.
+
+ 1.2.2 Grant Thornton Zimbabwe
+
+Grant Thornton Zimbabwe is a legacy of Camelsa Chartered Accountants, established in Harare by Mr Reggie Saruchera. The firm became an independent member firm of Grant Thornton International and took on the global brand in 1996. It has since developed into one of Zimbabwe's fastest-growing professional service firms providing audit and assurance, tax, advisory and IT related services to a wide client base (Grant Thornton, 2026).
+
+The Harare office of the firm is at Camelsa Business Park, 135 Enterprise Road, Highlands, Harare. There is also a second office located in Bulawayo at 1 Clark Road, Suburbs. Depending on the size, sector and geographic reach of the engagement, the Harare office is servicing both local and international clients. The student was posted to the Harare office, and occasionally travelled to client sites as well as to the Bulawayo office.
+
+The firm is registered with the Public Accountants and Auditors Board (PAAB) of Zimbabwe and is an accredited training provider for a number of professional bodies such as the Institute of Chartered Accountants of Zimbabwe (ICAZ), the Association of Certified Fraud Examiners (ACFE), the Association of Chartered Certified Accountants (ACCA) and the Institute of Chartered Accountants in England and Wales (ICAEW). The accreditation profile is a testament to the firm's dedication to professional development and its position in the Zimbabwean profession.
+
+ The school's vision, values and philosophy are clearly explained and understood.
+
+Grant Thornton's vision is to grow by providing dynamic organizations with services and to unlock the potential of clients and people (Grant Thornton, 2026). The vision is realised through a set of core values, captured in the acronym CLEARR, summarised in Table 1.1.
+
+Table 1.1 shows CLEARR values and meaning.
+
+| Value | Meaning |
+|--|-|
+Co-operation | Seek and offer assistance; operate effectively as a team |
+Leadership: have courage and inspire others; challenge each other to improve |
+Excellence: Always look for improvement; never be satisfied |
+Agility – think broadly, act quickly; thrive on change |
+Responsibility | Use influence wisely; own actions |
+Respect | Listen and understand; be forthright; create honest relationships |
+
+These values are not just aspirational. They are integrated into performance management, conduct expectations and client engagement processes. The attachment offered additional opportunities to see the application of CLEARR values in practice, especially in collaboration during the busy audit season and responsibility in preparing for compliance.
+
+ The organisational structure and corporate culture are 1.3
+
+ 1.3.1 Organisational Structure
+
+Grant Thornton Zimbabwe has a hierarchical and accessible organisational structure common to professional service providers. The Partners own the business and are ultimately responsible for client engagements and the firm's performance and are therefore responsible for strategic direction. Directors and Senior Managers sit below the partners and are responsible for service lines and for key client relationships. Engagement teams are led by managers and day-to-day fieldwork is supervised by Assistant Managers and Seniors. The detailed work is carried out by associates, including trainees and interns, under supervision (see Figure 1.3).
+
+The firm has its service lines grouped into client-facing and non-client-facing service lines. Client facing areas are Audit and Assurance, Tax, and Advisory. The IT Advisory sub-unit is responsible for supporting the audit teams in IT general controls, data analytics and system risk assessments. Non-client facing departments are those that do not interact with clients such as IT Support and Services, People and Culture (Human Resources), Administration, Drivers, Security and Cleaning.
+
+An organisational structure is not just a picture, it is a system of reporting, communication and accountability (Hofstede, 1991). The Grant Thornton Zimbabwe building allows for easy escalation processes, especially in the busy audit season when coordination between audit, IT and administrative functions are essential. The student's role in IT Support and Services with rotation into IT Audit gave them exposure to the IT support and client facing aspects of the structure.
+
+Figure 1.3: Organisational Structure of Grant Thornton Zimbabwe  
+(Attach organogram – based on internal company information)
+
+1.3.2 Corporate Culture
+
+The corporate culture is defined by the values, ethics, vision, behaviours and working environment of an organisation (Hofstede, 1991). It influences public image, employee engagement, retention and finally organisational performance. Grant Thornton Zimbabwe's culture is captured in the Global Code of Conduct and nurtured by the CLEARR values.
+
+All partners, regardless of role and seniority, are subject to the Global Code of Conduct. It regulates professional conduct, client relations, confidentiality, conflicts of interest and ethical considerations. As an attached student, the student noticed that the Code of Conduct is not treated as a formality. All new members, including the student, had to sign confidentiality agreements and acknowledge the understanding of the Code. These expectations were reinforced by periodic ethical and cyber security training (Grant Thornton, 2026).
+
+Grant Thornton Zimbabwe's culture can be described as:
+
+- Meritocratic – promotion and career opportunities are based on ability and performance, not on tenure.
+- Collaborative – teams collaborate across service lines, especially in audit season and preparation for GCCR.
+- Performance-oriented – professional standards, deadlines and client expectations are taken seriously.
+- Developmental – interns/trainees receive feedback and meaningful work.
+
+This culture directly impacted the student's experience. Senior staff were very willing to explain concepts, delegate responsibility and give feedback which helped to speed up learning and confidence. On the other hand, the high performance environment demanded fast adaptation to professional standards, as explained in Chapter Four.
+
+
+
+ CHAPTER 2: NATURE OF INDUSTRY
+
+ 2.1 Nature of Industry and Industry Requirements
+
+ The industry classification and regulatory environment will be explained.The industry classification and regulatory environment will be explained.
+
+Grant Thornton Zimbabwe is part of the professional services sector, namely accountancy and business advisory services. It's a knowledge-based industry, one that's regulated, with client confidentiality and a high priority on professional ethics. The industry is regulated in Zimbabwe mainly by the Public Accountants and Auditors Board (PAAB) under the Public Accountants and Auditors Act. The audit and assurance firms are required to register with PAAB and meet the practice, ethics and quality-control requirements of PAAB.
+
+The industry is regulated and standards based in a multi-layered fashion:
+
+Financial reporting standards: International Financial Reporting Standards (IFRS), which have been adopted in Zimbabwe.
+Auditing standards: International Standards on Auditing (ISA).
+Ethical standards: International Ethics Standards Board for Accountants (IESBA) Code of Ethics.
+Tax legislation – Zimbabwe Revenue Authority (ZIMRA) requirements and the Income Tax Act.
+- Labour legislation: Labour Act [Chapter 28:01] (Government of Zimbabwe, 1985).
+
+It is important to consider the regulatory environment and its implications for information systems. An audit firm is required to establish and retain documentation that meets professional standards and regulatory inspection, as well as access controls, audit trails and confidentiality safeguards. During the attachment the student had exposure to the following aspects of IT general controls, access reviews and compliance documentation that was influenced by this context:
+
+ The requirements are divided into two categories: Client-Facing and Non-Client-Facing.There are two types of requirements: Client-Facing and Non-Client-Facing.
+
+There are two main types of analysis of industry requirements: client-facing and non-client-facing functions.
+
+Client facing functions create revenue and require direct contact with the client. These include:
+
+- Audit and Assurance – independent verification of financial statements; largest department in terms of headcount and contribution to revenue.
+Tax – tax advisory, compliance, planning and dispute resolution.
+Advisory – transaction services, business restructuring, IT advisory, risk and compliance.
+
+Non-client-facing functions are those that help run the internal operations and support the client facing functions to work effectively. These include:
+
+- IT Support and Services – infrastructure, user support, systems administration and cybersecurity monitoring.
+- People and Culture – recruitment, payroll, training and employee relations.
+- Administration – facilities, logistics, reception and support services.
+
+The student was placed in a non-client facing role in IT Support and Services, and then rotated to a partially client facing role in IT Audit. This double exposure gave an insight into the relationship between IT operations and service delivery to the outside world (see Figure 2.1).
+
+Figure 2.1 shows the structure of the client-facing and non-client facing departments.  
+(Insert diagram.)
+
+ The industry requirements are the same as in 2.1.2 Industry Requirements as Learners.
+
+During the attachment, it was possible to observe several industry requirements:
+
+Confidentiality – Client information, access to the system and audit documentation are kept under strict control. The student entered confidentiality agreements and adhered to access limitations of client information.
+2. Documentation requirements – Workpapers for audits, evidence of testing and compliance of IT general controls are complete, accurate, and retrievable. This requirement was reinforced during the preparation of the GCCR.
+3. Professional scepticism – Auditors and IT auditors are required to question, verify and document. This was especially noticeable in the field at COTCO and Aripo.
+4. Ethical behaviour – Independence, objectivity and integrity are essential. These expectations were reinforced periodically by training.
+5. Cybersecurity and data protection – As regulatory and client demands for information security continue to grow, companies need to have strong security measures and ensure they are compliant.
+
+The student's perception of the professional services industry was influenced by these requirements, which meant that technical skills were required, but not enough. Documentation discipline is also a part of professional judgement and ethical awareness.
+
+ The student will describe the characteristics of products and service markets.
+
+ 2.2.1 Service Lines
+
+Grant Thornton Zimbabwe has an eclectic mix of professional services. The following is a summary of the main services.
+
+Audit and Assurance  
+Independent audits of financial statements, agreed-upon procedures, dividend certificates, attestation services and special investigations. The department provides services to clients in the banking and financial sector, agriculture, mining, manufacturing, retail and construction and the public sector. The audit practice is the biggest contributor of firm revenue and headcount.
+
+Tax  
+Tax advisory, tax planning and compliance, ZIMRA assistance and negotiations, mediation and payroll administration. The tax department advises audit teams on complex client issues and advises sole traders, partnerships, private and public companies and joint ventures.
+
+Advisory  
+Transaction advisory, business restructuring, accounting advisory services, and information technology advisory (ITA). The ITA sub-unit is responsible for providing assurance and advisory services on information systems, such as IT general controls review, data analytics, ERP strategy, system implementation support and data security.
+
+ 2.2.2 Service Markets
+
+Grant Thornton Zimbabwe serves a diverse set of markets, aligned with the global network's sector focus. These are briefly summarised in Table 2.1.
+
+Table 2.1 Service Markets and Client Examples:
+
+Market | Description | Client Examples |
+||--||
+Business Services | Market positioning / shareholder value | Various |
+Consumer Markets | Consumer businesses, supply chains | Lake Harvest |
+Energy sector, environmental compliance, Energy, Transition and Environment, ZESA |
+Financial Services | Banking, insurance, capital markets, pensions | Agribank, ZSE, Nyaradzo, Old Mutual |
+Government and Public Sector | Public service delivery, reform | Ministry of Education |
+Industrials and Manufacturing | Manufacturing, industrial clients | Lobels, Surface Wilmar, Eversharp (ART), Chloride, Softext |
+Private | Charities, education, social housing |
+Private Sector Healthcare | Healthcare providers | Various |
+Technology, Media and Telecommunications | TMT sector | Telone, Netone |
+
+The range of market served is indicative of the firm's intentional focus on dynamic and growth-oriented companies in a variety of industries. This diversification helps to spread the risk and offers employees exposure to different business models and risks.
+
+ 2.2.3 Client Engagement Exposure
+
+Student was involved in or assisted with engagements with the following clients during the attachment:
+
+- COTCO – audit fieldwork (physical security observation of IT, testing network segmentation, backup verification).
+Aripo – conduct audit fieldwork, including IT governance review, user access controls testing of HR system and draft findings.
+- AGRICURA (TSF) – systems walkthrough and overview, insight into client IT environments.
+- ART Group (Eversharp, Chloride, Softext) – client visits and IT support coordination.
+
+This exposure helped gain experience in the delivery of professional services, client relationship management and in the evaluation of IT risks in various operational settings.
+
+ Create and present a company and society connection for the project.
+
+ The Company's approach to Corporate Social Responsibility is outlined in the following Corporate Social Responsibility Philosophy.
+
+Grant Thornton Zimbabwe has an active corporate social responsibility (CSR) programme that the firm acknowledges that sustainable business practice involves contributing to the communities in which it operates. The CSR activities are in line with the firm's values such as responsibility and respect, and are based on education, health, environment and social welfare.
+
+ 2.3.2 Education and Digital Inclusion
+
+The firm has generously donated computer equipment and career guidance programmes into the field of education. In the past computer laboratories have been donated to schools like Nyazura High School and Nyahuni High School and career guidance has been given at forums like Ngaifunde.
+
+The student was involved with a CSR initiative at Whawha Prison Complex, where Grant Thornton provided desktop computers and equipment. The student participated in the following activities:
+
+- Setup and configuration of donated desktop computers.
+- Computer Literacy training to inmates on basic computer skills including operating system, mouse, keyboard and basic file management.
+- Being part of the firm's graphics and documentation team, helping to take photos and videos of the event to document for the firm and to communicate.
+
+This initiative showed how information systems skills can be used to promote digital inclusion and social rehabilitation. It also demonstrated the firm's dedication to the cause of making technology accessible to other clients than its commercial ones.
+
+Figure 2.2: CSR Activity – Desktop Donation at Whawha Prison Complex  
+(Insert photograph.)
+
+ 2.3.3 Charity, Environment and Healthcare
+
+The firm's CSR activities go beyond education:
+
+- Community – Food and financial donations to community groups, such as NewStart Children's Home.
+- Environment – Involvement in environmental clean-up and protection programmes; recognition by Proudly Zimbabwean Foundation for well maintained premises and external environment.
+- Healthcare – Donation of medical equipment to referral hospitals, including autoclave machines, to Chinhoyi Hospital.
+
+The activities are part of a wider thinking on corporate citizenship that is consistent with the firm's values. At the information systems level, these activities also provide opportunities to digital social impact, such as digital literacy programs or equipment donation.
+
+ 2.3.4 Reflection on Society Connection
+
+The Whawha Prison program was highly important. Access to technology is constrained in correctional facilities and digital literacy can have a tangible impact on rehabilitation and reintegration. The student's participation in the technical setup and the training part offered real-world application of the information systems competencies to social goals.
+
+This experience helped reinforce a fundamental observation: benefits of information systems go beyond commercial efficiency to social inclusion, capability building and access to opportunity.
+
+
+
+ The third chapter is entitled, “Expectations Versus Reality.”
+
+ 3.1 Expectations Versus Reality
+
+ 3.1.1 Pre-Placement Expectations
+
+Before the student began the attachment, there were some expectations that they had of what work in an IT department of a professional services firm would look like. These expectations were influenced by academic studies, accounts from peers and overall assumptions about corporate IT environments. The main objectives were:
+
+Hardware work – a lot of time spent in assembling, disassembling and repairing computer hardware.
+2. Software Development exposure – exposure to the back end, especially PHP and MySQL, supporting in-house systems.
+4. Structured team environment – within a defined team with specialisations.
+4. Application of academic theory – direct application of modules such as Systems Analysis and Design, Database Management and Management Information Systems.
+5. Exposure to enterprise systems – working with large scale ERP or audit systems.
+
+3.1.2 Actual Experience
+
+These expectations were validated and tested by the reality of the attachment.
+
+Hardware exposure – There was a fair amount of hardware exposure as expected. The student replaced RAM, SSD, HDD, keyboard, screen, fan and network card, diagnosed power, screen and boot failures, and performed BIOS configuration. The complexity and variety of the hardware work was more than anticipated in several areas, including motherboard level repairs, and laptop reassembling.
+
+Software development – The back-end software development was somewhat not met. The majority of the enterprise software used by the firm (Voyager, IDEA, Remarque, Pentium, Mercury) is developed and maintained by Grant Thornton International Limited (GTIL) with issues escalated centrally. The opportunity to design and develop a comprehensive Web-based system based on PHP and MySQL, however, was available during the Capstone project. This helped to offset the lack of exposure to enterprise codebases, and also showed end-to-end development capability.
+
+Team environment – A team structure was expected and found, however, the team structure was more fluid than expected. The size of the IT department is relatively small and team composition varies with the workload, audit season or priorities of the project. The student interacted with the Industrial Supervisor (an experienced IT auditor), other IT personnel and worked with colleagues remotely in Bulawayo.
+
+Academic theory – Students were partially able to apply academic theory, understanding that this will not translate exactly into real work. Relevant modules included Database Management, Systems Analysis and Design and Networking. Some of the theoretical content was not immediately applicable, and some of the practical skills covered (such as administration of Microsoft 365, administration of Sophos firewall and operations with Active Directory) were not delved into deeply enough at university. This gap will be explored more in Chapter Five.
+
+Systems exposure – The student had exposure to Active Directory, Microsoft 365, Sophos Central, the Voyager audit platform, IDEA data analytics and the GCCR compliance framework. This was much broader than expected, but depth of access was limited due to security and licensing issues.
+
+Table 3.1 shows the Expectations Versus Reality Matrix.The Expectations Versus Reality Matrix is shown in table 3.1.
+
+| Expectation | Reality | Assessment |
+|--|-|-|
+The hardware work was extensive, and hardware repairs and diagnostics were done, which exceeded the amount of time expected. |
+Backend software development: access to enterprise software limited; capstone offered opportunity to develop in this area | Partially meets |
+Clear team organization | Dynamic team composition and good teamwork | Meets |
+Partially applied – some theory is not applied and new skills are developed | Partially met |
+Exposure to Enterprise systems: AD, M365, Sophos, Voyager, IDEA, GCCR | Broad exposure | Exceeded |
+
+ 3.1.3 Unexpected Dimensions
+
+A few aspects of the attachment were not predicted:
+
+2. IT Audit rotation – Structured rotation to the IT Audit function encompassing IT general controls, audit methodology, fieldwork and reporting. This was not foreseen at the beginning and one of the most beneficial aspects of the attachment.
+Compliance and audit readiness – Student was exposed to the field of regulatory and international compliance through participation in the GCCR preparation.
+3. Client site visits – travel to client sites (COTCO, Aripo, AGRICURA, ART) gave opportunities to see client sites in action and understand IT risk assessments in practice.
+4. Corporate social responsibility – Involving in Whawha Prison CSR showed the social aspect of corporate IT practice.
+5. Infrastructure resilience – Fibre break response, Starlink failover and server room maintenance showed that in order to maintain business continuity, there are a number of operational challenges to consider.
+
+ Assignments, and relevance to the Degree Programme 3.2
+
+ 3.2.1 Overview of Assignments
+
+The student's work involved with assignments included User Support, Infrastructure, Cyber Security, Compliance and Audit. The main categories of work are briefly summarised below and then shown in terms of the degree programme in Table 3.2.
+
+Support and help desk operations.  
+The student was responsible for first line and second line support to about 200 users in Harare and Bulawayo. Some of the tasks carried out were password resets, unlocking of accounts, Active Directory profile management, Microsoft 365 configuration, support for MFA, software installations, printer diagnostics and remote assistance through the Teamviewer, Quick Assist, Teams and AnyDesk.
+
+How to repair and maintain hardware.How to maintain hardware and repair it.  
+Hardware tasks consisted of RAM, SSD and HDD diagnosis/replacement, keyboard, screen, fan and network card replacement, power adapter testing using a multimeter, BIOS configuration, and full laptop and desktop disassembly/reassembly. The student also upgraded the HDD to SSD in Office Desktops to support the Windows 11 OS compatibility and performance.
+
+Software and Systems Administration  
+Tasks involved with Windows 10 and Windows 11 installation, driver management, Microsoft 365 account provisioning, deployment and management of Sophos AV, installation and troubleshooting of Voyager and IDEA, and resolution of Excel related issues.
+
+Networking and Infrastructure  
+Configured and troubleshooted VLANs, patching and testing fibre optics, setting up and configuring wireless access points, troubleshooting Wi-Fi, managed Sophos firewall rules, supported VPNs, maintained PABX, and managed network cables.
+
+Cybersecurity and Compliance  
+Student completed Cyber Awareness Training and The Password Playbook certification (both through Proofpoint). The cybersecurity related activities comprised of phishing awareness support, MFA set up, MFA troubleshooting, Sophos endpoint management, and involvement in security incident response (fibre breaks, account disabling).
+
+IT Audit Rotation  
+Student assisted senior IT auditors and underwent IT audit methodology training, read through the ITGC documentation, took part in IT access control testing for a client's SAP system, noted access anomalies, participated in audit planning, prepared workpapers, used IDEA for data extraction and sampling, and helped with audit findings and reporting. The field work was carried out at COTCO and Aripo.
+
+GCCR Preparation  
+The student helped prepare the firm for the Global Compliance and Certification Review (GCCR) by gathering IT policies, logs of access, and change management records and control evidence for international audit. The student participated in the GCCR results meeting and made contributions to the amendments identified.
+
+Capstone Project – DriverBoard  
+The student created and implemented a web-based Driver availability & contact management system called "DriverBoard" to solve an operational coordination issue in the company. It has been built on PHP, MySQL, HTML, CSS, and JavaScript in a XAMPP environment, and has a role-based user access for administrators, security, drivers, and staff members. Separate capstone documentation (see Appendix IV) provides documentation of the project.
+
+Corporate Social Responsibility – Whawha Prison Complex  
+The student was involved in the desk-top computer donation and installation at Whawha Prison Complex; basic computer literacy training was provided to inmates; and basic photos and videos were taken of the event.
+
+Professional Certifications  
+During the attachment, the student has undertaken the following certifications:
+
+Cyber Awareness Training (Proofpoint)
+Password is the Playbook (Proofpoint)
+- ISO 27701 Privacy Information Management
+- ISO 27001 Information Security Management (seminar)
+- Certified Information Professional (CIP)
+
+Table 4.2: Professional Certifications Completed (also in Chapter Four)
+
+| Certification | Provider | Relevance |
+|-|--||
+Proofpoint also offers cyber awareness training and phishing awareness and incident reporting.
+The Password Playbook is Proofpoint's guide to password management and authentication.
+ISO 27701 Privacy information management |
+A seminar to learn about ISO 27001 - Information security management.Seminar for learning the ISO 27001 - Information security management.
+AIIM Certified Information Professional (CIP) | Information governance | AIIM |
+
+ This will be evaluated in relation to the Degree Programme in which it is used.
+
+The WRL assignments were highly relevant to the Bachelor of Commerce Honours Degree in Information Systems. Table 3.2 lists specific assignments to modules studied at university.
+
+The assignments shown in Table 3.2 are linked to the programme modules.Assignments in Table 3.2 are linked to the programme modules.
+
+WRL Assignment | Linked Module(s) | Nature of Linkage |
+|--|-||
+Identify, assemble and troubleshoot components. | Computer Architecture and Organisation; Introduction to Computers | Hardware maintenance and repair |
+Active Directory administration and user administration, operating systems, foundations of information systems, user account administration and access control.
+The installation and deployment of software and Windows systems | Operating Systems; Software Engineering | Troubleshooting of software and Windows systems |
+Networking – VLAN, Wi-Fi, VPN, firewall, Data Communications and Computer Networks, Network segmentation, connectivity, security |
+Assess and design controls for IT systems; systems analysis and design; auditing (cross-disciplinary) |
+By IDEA data analytics we mean data systems, applied statistics, pattern identification and data extraction including sampling.
+Driving Experience: DriverBoard capstone | Database Systems; Object Oriented Programming; Software Engineering; Systems Analysis and Design | Full development lifecycle; database design; authentication; security |
+Engage in the preparation of a GCCR.Prepare a GCCR document. | Information Systems Research Methods and Ethics and Professionalism | Prepare documents for compliance and evidence management. |
+In this module, participants will learn about cybersecurity training, ethics and professionalism, cybersecurity fundamentals, awareness, incident response, and policy compliance.
+
+The above linkages can be viewed as an extension of the degree programme applied in the attachment. But there are gaps, too, that the map shows. The student was not well prepared in the following areas:
+
+- Cloud Services Administration (Active Directory in Azure, Microsoft 365 Administration, Virtual machines and virtual networks)
+Enterprise Cyber Security Tooling – Sophos Central, Firewall rule management, Endpoint protection.
+- IT audit methodology – IT general controls, COBIT, audit workpaper standards.
+- Compliance frameworks – ISO 27001, ISO 27701, GCCR.
+
+These gaps are addressed in the recommendations in Chapter Five.
+
+ Content of the analytical reflection on relevance: 3.2.3
+
+There are three levels of relevance of WRL assignments to the degree programme:
+
+Technical relevance – Most of the assignments were based on technical material learnt in modules like Database Systems, Networking and Operating Systems. Use of these concepts in a real world environment enhanced understanding and revealed the difference between what is simplified in class and real world complexity.
+
+Professional relevance – Attachment gained skills and developed abilities which cannot be learned in class: client confidentiality, documentation discipline, escalation procedures, time management in stress, professional communication.
+
+Career relevance – Career rotation into IT audit and exposure to cyber security, compliance and systems development helped the student better understand his career interests. The attachment highlights opportunities for information systems graduates in the field of IT support, systems administration, IT audit, cyber security, compliance and application development.
+
+To sum up, the relevance of the WRL assignments, in terms of technical content and professional formation was very high for the degree programme. The gaps identified give positive feedback for curriculum review.
+
+
+
+ Students will learn how to assess and improve their own performance.Students will be able to evaluate and enhance their work and performance.
+
+ 4.1 Key Skills Developed
+
+ 4.1.1 Technical Skills
+
+The attachment gave him a wide range of technical skills, some of which were not dealt with in the university course.
+
+User and Access Management - Control access to windows, doors, and skylights  
+The student learned how to handle user accounts in Active Directory, create, modify, disable, and unlock accounts; manage group membership; and reset passwords. New features were also added to Microsoft 365 administration, such as license assignment, mailbox configuration, provisioning of OneDrive, and support for MFA.
+
+Diagnostics and repairing hardware issues.Hardware Diagnostics and Repair.  
+Observation and independent use of hardware skills. After the attachment's completion, the student was able to identify power, display, storage, keyboard and thermal issues, swap out RAM, SSDs, HDDs, keyboards, screens, fans and network cards, configure the BIOS and disassemble and reassemble the laptop.
+
+Networking and Infrastructure  
+The networking skills covered were VLAN configuration and troubleshooting, fibre optic patching and testing, wireless access point configuration, wireless access point troubleshooting, VPN support, firewall rule management, PABX maintenance and structured cabling.
+
+Cybersecurity  
+The cyber security skills covered were phishing awareness, MFA implementation, Sophos endpoint management, access control review and incident response and security awareness training.
+
+IT Audit and Compliance  
+IT audit skills covered IT general controls testing, access control review, change management review, audit workpaper preparation, data analytics via IDEA, findings documentation and compliance document management.
+
+Software Development  
+The DriverBoard capstone project worked on skills relating to requirements analysis, database design, backend development (PHP), frontend development (HTML, CSS, JavaScript), authentication, role based access control, security implementation (CSRF protection, prepared statements, password hashing) and system documentation.
+
+ The student will distinguish between professional and interpersonal skills.
+
+Communication  
+A student acquired the technical communication with non-technical users, escalation and recording of work, skills. Working with partners and managers, auditors and support personnel enhanced confidence and professionalism.
+
+Teamwork and Collaboration  
+The attachment involved working with the IT team, audit teams, admin and remote colleagues. The student was able to work well as a team member and pass on information and support others when needed.
+
+Effective time management and prioritisation skills.  
+Disciplined time management was necessary to handle multiple tickets, project work, audit fieldwork, compliance preparation and academic work. The student developed an approach to task prioritisation and gained an understanding of balancing competing demands.
+
+Problem Solving and Analytical Thinking  
+Systematic diagnosis was needed to troubleshoot hardware, software, network and security problems. The student was able to formulate a systematic problem solving process: observe symptoms, isolate variables, test hypotheses, take action/implement solutions, and check results.
+
+Adaptability  
+The attachment needed to be adapted to the professional setting, to new systems, new colleagues and new priorities. Student showed resilience and willingness to learn.
+
+ 4.1.3 Summary of Skills Developed:
+
+Table 4.1: Key Skills Developed During Attachment
+
+| Category | Skills |
+|--||
+Technical – Support | Active Directory, Microsoft 365, MFA, remote support tools, ticketing |
+Technical – Hardware – Diagnostics, component replacement, BIOS, assembly/disassembly |
+Technical – Networking – VLAN, Wi-Fi, VPN, firewall, fibre, PABX, cabling |
+Technical – Security: Sophos, Phishing awareness, Access control, Incident response |
+Technical – Audit | ITGC testing, IDEA, workpapers, findings, compliance |
+Technical – Development: PHP, MySQL, HTML, CSS, JavaScript, XAMPP, RBAC |
+Professional | Communication skills, teamwork, time management, documentation |
+Analytical | Structured troubleshooting, root cause analysis, risk assessment |
+
+ 4.2 Personal Development
+
+ Student will demonstrate a sense of confidence and professional identity.
+
+The student was not sure of the expectations of the profession, technical skills and his/her ability to make a contribution at the beginning of the attachment. The confidence level was significantly raised by the end of the attachment. This was reflected in the student's willingness to take on independent hardware repairs, interact with senior staff, present the capstone project and participate in audit fieldwork.
+
+Changing from student to professional included new behaviours: punctuality, professional dress, confidentiality discipline, escalation protocols, and responsibility for outcomes. The student internalised these expectations over time, with positive feedback from the Industrial Supervisor and colleagues.
+
+ 4.2.2 Career Clarity
+
+The attachment was helpful in terms of direction in the career. The student's career interests were general and somewhat vague before the placement. The student came in contact with IT support, infrastructure, cyber security, compliance and IT audit and assessed each of these areas based on his/her aptitude and interests.
+
+The IT Audit rotation had a significant impact. There was a good match between the student's strengths and interests, and the technical systems knowledge, risk assessment, documentation and client interaction. The cybersecurity and compliance exposure also created a potential information security and privacy management avenue. The attachment was therefore a realistic ground for the planning of post-graduation career.
+
+ The extent to which pupils know themselves and their areas for development.
+
+The same attachment also identified aspects that needed to be further developed:
+
+Advanced networking – need to learn more about VLAN, firewall and routing concepts.
+Structured learning is required for cloud administration, Azure AD, Microsoft 365 administration and virtualisation.
+The Audit methodology (COBIT, ITIL and ISO standards) needs to be studied formally.
+Technical writing – Documentation/report writing is still a work in progress.
+- Public speaking – Further develop presentation skills, especially to senior audiences.
+
+The identification of these gaps is a developmental outcome. The student has shown actions that will help them to address them – professional qualifications and appropriate final year modules.
+
+ 4.3: Managing conflict between personal and organisational goals
+
+ The conflict was of a local nature.The conflict was local.
+
+There are often times when there is a conflict between personal goals and organisational goals, and this is often the case in the workplace, especially for students balancing academic and work commitments. While attached, there were a number of tensions:
+
+Time allocation – balancing daily work with academic report writing and capstone development.
+2. Remuneration expectations – The internship allowance was low compared to the work load; this needed to be adjusted in personal financial expectations.
+3. Autonomy versus supervision – Wanting to work alone versus wanting to use a procedure and get approval.
+4. Learning vs delivery – Conflict between time to learn and delivery time.
+
+ 4.3.2 Strategies Adopted
+
+The student used a couple of strategies to constructively manage these tensions:
+
+Structured scheduling – Making time for schoolwork, typically outside of the school day, such as on weekends and during non-rush hours.
+- Prioritisation – Identifying the tasks that are most important and then allocating effort accordingly.
+- Communication – discussing academic deadlines with the Industrial Supervisor with flexibility where necessary.
+Reframing – Thinking of the attachment as an investment in long-term career capital, instead of short-term compensation.
+Support-seeking – Seeking support from family, peers and university.
+
+ 4.3.3 Resolution and Learning
+
+Conflict resolution needed a mature approach: recognition of legitimate organisational needs and safeguarding of personal academic duties. The student has learned that conflict does not have to be destructive; that positive communication and planning can help to bring together seemingly competing goals.
+
+A positive outcome of this process was improved time management, negotiation skills and self-discipline. These are transferable skills that will be useful to the student in other work and learning environments.
+
+The experience also highlighted the importance of clear expectations. If the objectives of the organisation and the individual are clearly mentioned, there are less chances of misunderstanding and alignment is easier.
+
+
+
+ CHAPTER 5: CONCLUSION
+
+ 5.1 Re-entry into the University
+
+The Work-Related Learning attachment took place in Year 3. Re-entry to the university in the last year is a time to review and reinforce learning, as well as identify gaps and get ready for professional practice.
+
+The attachment has identified the relevance of particular modules and made suggestions for areas to be studied in greater detail. In particular, the student intends to:
+
+Improve networking, cloud management and cybersecurity knowledge.
+Work towards additional qualifications in information security and IT audit.
+Use practical experience in end of course work and end of year projects.
+- Exchange ideas with colleagues to deepen their learning.
+
+Re-entry is therefore not a return to theory, but rather the chance to further engage in the process of theory-to-practice integration. The attachment has shown that learning and application of knowledge are mutually reinforcing.
+
+ 5.2 The University is recommended to implement the following measures:
+To enhance Industry Liaison and Placement Support, the following activities are carried out:
+
+The University should have regular contact with the organisations where students are attached, not just at assessment times, but throughout the attachment. Frequent communication would allow for earlier identification of issues and better alignment of what is taught and expected at school with what is experienced in the workplace.
+
+Recommendation: Make communication with host organisations formal and planned, with at least one planned communication other than formal assessment visits during the middle of placement.
+
+ Introduce/Strengthen Cloud and Enterprise Systems Content.
+
+The attachment showed that cloud services (Azure AD, Microsoft 365, virtual machines, virtual networks) and enterprise systems (Active Directory, Sophos, audit platforms) are a key part of the modern IT practice. These regions were not sufficiently developed in the university.
+
+Recommendation: Add or increase cloud computing, enterprise systems administration and identity management modules at the 2nd year, before attachment.
+
+ Aim to improve the content of cybersecurity and IT audit
+
+There was a strong demand for cybersecurity and IT audit skills, which are growing sectors of the industry, as shown by the attachment. Students who are exposed to COBIT, ISO 27001, ISO 27701 and IT general controls would be better prepared for IT audit and compliance positions.
+
+Recommendation: Provide basic information on IT governance frameworks, information security standards and IT audit methodology.
+
+ 5.2.4 Give Pre-Placement Professional Grooming
+
+Getting from college to work demands more than technical skills. Professional conduct, dress, communication, confidentiality and workplace etiquette are very important but not always explicitly addressed.
+
+Recommendation: Provide pre-placement seminars on professional conduct, communication in the workplace, ethical responsibilities and expectations in the workplace.
+
+ 5.2.5 Support planned rotation of placements
+
+The rotation of students within the departments was well structured and improved the learning experience. The university should strive to provide interns with exposure to multiple functions wherever feasible, through the efforts of the host organisation.
+
+Recommendation: Add rotation expectations to placement agreements and host organisations to document a rotation plan.
+
+ The Company is recommended to implement the following measures to address the identified issues:
+
+ 5.3.1 Develop and formalise Intern Rotation and Development Plans
+
+The student's rotation was partially informal, but it was beneficial to the student. A written rotation plan with clear goals and schedules will add structure and accountability.
+
+Recommendations: Give interns a written rotation and development plan at the start of the attachment.
+
+ 5.3.2 Strengthen Knowledge Management
+
+The student found that there was room for better knowledge sharing with an internal wiki that is searchable instead of static documentation in an Excel spreadsheet. This would minimize repetitive support requests and enhance the onboarding process.
+
+Recommendation: Build an internal knowledge base that can be searched to find IT support procedures and common problems.
+
+ 5.3.3 Expand Cybersecurity Awareness Programmes
+
+The firm offers phishing simulations and cybersecurity training, but regular updates would help to keep the knowledge current and minimize the risk.
+
+Recommendation: Start short, frequent cyber security awareness messages on password hygiene, MFA and phishing.
+
+ 5.3.4.1 Ensure that CSR Technology Initiatives are continued and expanded.
+
+The Whawha Prison CSR initiative showed how technology donation and training can help to improve social inclusion. Growing these programs would help strengthen the company's community presence.
+
+Recommendation: Persist and increase technology-related CSR activities such as equipment donation and digital literacy training.
+
+ 5.4 Conclusion
+
+This report records and analyses the attachment of Work-Related Learning that took place at Grant Thornton Chartered Accountants Zimbabwe from January to December 2026. The attachment offered extensive experience in IT support, infrastructure, cyber security, compliance, IT audit and systems development. It allowed for the practical application of academic theory, technical and professional skills, and helped to clarify career direction.
+
+The attachment verified that information systems graduates are able to make a significant impact in a variety of roles within professional services companies. It also showed that for success in such settings, technical skills are not enough, but professional behavior, communication, documentation discipline, ethical awareness and adaptability are also critical.
+
+The report has indicated areas for improvement in the university preparation and organisational placement practice. If these recommendations are followed, the future WRL experiences for students and host organisations would be enhanced.
+
+To sum up, the WRL attachment has been an enriching and meaningful part of the degree programme. It has connected academic teaching with professional practice and has prepared students for the last year of learning and for professional practice after graduation.
+
+
+
+ REFERENCES
+
+Apache Friends (2026) XAMPP. Apache Friends is available at: https://www.apachefriends.org/ (Accessed: 29 August 2026).
+
+Grant Thornton (2026) About Grant Thornton Zimbabwe. A copy of this is available from: https://www.grantthornton.co.zw/ (Accessed: 29 August 2026).
+
+Labour Act [Chapter 28:01] (Government of Zimbabwe 1985). Harare: Government Printers.
+
+Hofstede, G. Cultures and Organizations: Software of the Mind (1991) London: McGraw-Hill.
+
+The COBIT 2019 Framework by ISACA (2020) Governance and Management Objectives. Schaumburg, IL: ISACA.
+
+ISO 27701:2019 Security Techniques – Extension to ISO/IEC 27001 and ISO/IEC 27002 for Privacy Information Management (PIM). Geneva, Switzerland: International Organization for Standardization.
+
+Management Information Systems: Managing the Digital Firm (Laudon, K.C. and Laudon, J.P. 2023). 17th edn. Harlow: Pearson.
+
+MDN Web Docs (2025) Web Technology for Developers. Accessed: 29 August 2026, available at: https://developer.mozilla.org/en-US/docs/Web.
+
+The Work-Related Learning Policy for the Faculty of Business Sciences at Midlands State University (2026). Midlands State University (MSU), Gweru.
+
+OWASP (2021) OWASP Top 10:2021. Available at: https://owasp.org/Top10/2021/ (Accessed: 29 August 2026).
+
+The PHP Group: PHP Manual: Password Hashing and Sessions. This is available at https://www.php.net/manual/en/book.password.php (Accessed: 29 August 2026).
