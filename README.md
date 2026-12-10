@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Sean Pamire [@LilSean2004]
 - 👀 I’m interested in cyber security (Security [both offensive and defensive]; and GRC)
-- 🌱 I’m currently learning Information Systems 
+- 🌱 Information Systems candidte at MSU, and hold other professional courses certifications e.g C3SA; CIP; AI Governance & Risk Management; ISO 27701; Python Programming;   
 - 💞️ I’m looking to collaborate on Ethical Hacking
 - MY first internship: I was an IT Support & GRC Analyst at Grant Thornton Zimbabwe (Harare Office: On-site; Bulawayo Office: Remote)
 - My second internship: I was a cyber security R&D Analyst (Red Team) at STRINT Technologies (India Office: Remote)
